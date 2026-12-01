@@ -1,0 +1,11 @@
+# Vivado-generated products
+/.Xil/
+/VHDL_prakt/.Xil/
+/VHDL_prakt/VHDL_prakt.cache/
+/VHDL_prakt/VHDL_prakt.gen/
+/VHDL_prakt/VHDL_prakt.hw/
+/VHDL_prakt/VHDL_prakt.ip_user_files/
+/VHDL_prakt/VHDL_prakt.runs/
+/VHDL_prakt/VHDL_prakt.sim/
+*.jou
+vivado*.log

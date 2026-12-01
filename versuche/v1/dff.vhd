@@ -2,8 +2,8 @@
 -- D-FlipFlop
 
 ENTITY dff IS
-	PORT (d, clk : IN bit;
-	      q      : OUT bit);
+	PORT (d, clk : IN std_logic;
+	      q      : OUT std_logic);
 END dff;
 
 ARCHITECTURE behav OF dff IS

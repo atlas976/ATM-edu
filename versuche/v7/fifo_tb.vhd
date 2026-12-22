@@ -8,6 +8,15 @@ END fifo_tb;
 ARCHITECTURE stimul OF fifo_tb IS
 
 	-- Component declaration
+	COMPONENT fifo
+		GENERIC (ld_depth : integer;
+			 level : integer);
+		PORT (data_in : IN std_logic_vector(7 DOWNTO 0);
+			data_out : OUT std_logic_vector(7 DOWNTO 0);
+			we, re : IN std_logic;
+			full, empty, level_reached : OUT std_logic;
+			clk_in, clk_out, res : IN std_logic);
+	END COMPONENT;
 	
 	SIGNAL clk1,clk2,res :std_logic := '0';
 	SIGNAL we,re :std_logic := '0';
@@ -19,7 +28,17 @@ ARCHITECTURE stimul OF fifo_tb IS
 BEGIN
 
 	-- Component instantiation
-	mut: ...
+	mut: fifo GENERIC MAP (ld_depth => 3, level => 5)
+		PORT MAP (data_in => data1,
+			data_out => data2,
+			we => we,
+			re => re,
+			full => full,
+			empty => empty,
+			level_reached => lr,
+			clk_in => clk1,
+			clk_out => clk2,
+			res => res);
 
 	c1: PROCESS
 	BEGIN

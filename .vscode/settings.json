@@ -1,0 +1,26 @@
+{
+  "vhdlls.languageServer": "embedded",
+  "vim.useSystemClipboard": true,
+  "vim.hlsearch": true,
+  "editor.lineNumbers": "relative",
+  "editor.minimap.enabled": false,
+  "[vhdl]": {
+    "editor.tabSize": 4,
+    "editor.formatOnSave": false,
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": true
+  },
+  "files.exclude": {
+    "**/.Xil": true,
+    "VHDL_prakt/VHDL_prakt.cache": true,
+    "VHDL_prakt/VHDL_prakt.gen": true,
+    "VHDL_prakt/VHDL_prakt.hw": true,
+    "VHDL_prakt/VHDL_prakt.ip_user_files": true,
+    "VHDL_prakt/VHDL_prakt.runs": true,
+    "VHDL_prakt/VHDL_prakt.sim": true
+  }
+}

@@ -1,0 +1,7 @@
+# The exercises reuse design units from previous exercises.
+# VHDL's implicit work library refers to the current logical library, defaultlib.
+[libraries]
+defaultlib.files = [
+    'versuche/**/*.vhd',
+    'VHDL_prakt/VHDL_prakt.srcs/**/*.vhd',
+]

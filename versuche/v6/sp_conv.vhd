@@ -7,14 +7,16 @@ ENTITY sp_conv IS
 END sp_conv;
   
 ARCHITECTURE behav OF sp_conv IS
-    SIGNAL internal_reg : std_logic_vector(7 DOWNTO 0);
+    SIGNAL internal_reg : std_logic_vector(7 DOWNTO 0) := (others => '0');
 BEGIN
   r: PROCESS (clk)
   BEGIN
   	IF clk'EVENT AND clk='1' THEN
-
-		-- Fill in here
-
+        if res = '1' then
+            internal_reg <= (others => '0');
+        else
+		    internal_reg <= internal_reg(6 downto 0) & d_in;
+		end if;
 	END IF;
   END PROCESS r;
   d_out <= internal_reg;

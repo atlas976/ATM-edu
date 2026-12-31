@@ -24,8 +24,8 @@ use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.numeric_std.ALL;
 
 entity fifo is
-    Generic ( ld_depth : integer := 3;
-              level : integer := 5);
+    Generic ( ld_depth : natural := 3;
+              level : natural := 5);
     Port ( data_in : in STD_LOGIC_VECTOR (7 downto 0);
            data_out : out STD_LOGIC_VECTOR (7 downto 0);
            we : in STD_LOGIC;
@@ -107,7 +107,8 @@ begin
             write_add2 <= write_add1;
         end if;
     end process;
-
+    
+    -- comparison logic
     full_int <= '1' when write_ptr(ld_depth) /= read_add2(ld_depth) and
                         write_ptr(ld_depth - 1 downto 0) = read_add2(ld_depth - 1 downto 0) else '0';
     empty_int <= '1' when read_ptr = write_add2 else '0';

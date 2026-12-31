@@ -9,8 +9,8 @@ ARCHITECTURE stimul OF fifo_tb IS
 
 	-- Component declaration
 	COMPONENT fifo
-		GENERIC (ld_depth : integer;
-			 level : integer);
+		-- GENERIC (ld_depth : integer;
+		--	 level : integer);
 		PORT (data_in : IN std_logic_vector(7 DOWNTO 0);
 			data_out : OUT std_logic_vector(7 DOWNTO 0);
 			we, re : IN std_logic;
@@ -28,7 +28,7 @@ ARCHITECTURE stimul OF fifo_tb IS
 BEGIN
 
 	-- Component instantiation
-	mut: fifo GENERIC MAP (ld_depth => 3, level => 5)
+	mut: fifo -- GENERIC MAP (ld_depth => 3, level => 5)
 		PORT MAP (data_in => data1,
 			data_out => data2,
 			we => we,

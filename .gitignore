@@ -9,3 +9,10 @@
 /VHDL_prakt/VHDL_prakt.sim/
 *.jou
 vivado*.log
+
+# mac-hdl build artifacts
+/build/
+*.vcd
+*.ghw
+*.fst
+work-obj*.cf

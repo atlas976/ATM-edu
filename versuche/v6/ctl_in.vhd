@@ -148,7 +148,6 @@ begin
                          inc_aal1 <= '0';
                          sel <= "00";
                          we_fifo <= '1';
-            when others => report "Unvalid state for Output!" severity failure;
          end case;
 
     end process;

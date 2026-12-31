@@ -24,8 +24,8 @@ use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.numeric_std.ALL;
 
 entity fifo is
-    Generic ( ld_depth : natural := 3;
-              level : natural := 5);
+    Generic ( ld_depth : natural := 7;
+              level : natural := 53);
     Port ( data_in : in STD_LOGIC_VECTOR (7 downto 0);
            data_out : out STD_LOGIC_VECTOR (7 downto 0);
            we : in STD_LOGIC;

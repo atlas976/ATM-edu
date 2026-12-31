@@ -1,0 +1,25 @@
+{
+  "language": "vhdl",
+  "top": "pack",
+  "sources": [
+    "versuche/v2/my_comps.vhd",
+    "versuche/v2/sn_cnt.vhd",
+    "versuche/v3/aal1_crc_gen.vhd",
+    "versuche/v3/aal1_gen.vhd",
+    "versuche/v5/hec_gen.vhd",
+    "versuche/v5/head_gen.vhd",
+    "versuche/v6/sp_conv.vhd",
+    "versuche/v6/ctl_in.vhd",
+    "versuche/v6/ingress.vhd",
+    "versuche/v7/fifo_behav.vhd",
+    "versuche/v8/out_path.vhd",
+    "versuche/v9/pack.vhd"
+  ],
+  "testbench": {
+    "sources": [
+      "versuche/v9/pack_tb.vhd"
+    ],
+    "top": "pack_tb",
+    "stopTime": "1000us"
+  }
+}
